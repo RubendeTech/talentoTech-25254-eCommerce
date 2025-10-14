@@ -1,4 +1,4 @@
-# Ejemplo para Pre-entrega
+# Pre-entrega
 
 ## Proyecto E-Commerce
 

@@ -40,7 +40,7 @@
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="pre-entrega-ejemplo" />
+      <module name="pre-entrega" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
